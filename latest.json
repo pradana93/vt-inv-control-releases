@@ -2,7 +2,7 @@
   "versionCode": 5,
   "versionName": "1.4.0",
   "apkUrl": "https://github.com/pradana93/vt-inv-control-releases/releases/download/v1.4.0/DCVittoria-Inventory-1.4.0-release.apk",
-  "sha256": "f0ff4ec15f080b573873741dd1224f4775f2904d77d2613e3e578b73c973ea2d",
+  "sha256": "33f4d6c5702b69fa34d9a4af8a889f9c2728ac30472a59ae8493f20d7d77627b",
   "notes": "Role-based akses APK, Weekly admin-only, SKU Settings untuk admin dan role Inventory, serta auto-updater GitHub.",
-  "publishedAt": "2026-12-20T13:38:33Z"
+  "publishedAt": "2026-12-20T13:53:30Z"
 }
