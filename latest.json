@@ -1,8 +1,8 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4.0",
-  "apkUrl": "https://github.com/pradana93/vt-inv-control-releases/releases/download/v1.4.0/DCVittoria-Inventory-1.4.0-release.apk",
-  "sha256": "33f4d6c5702b69fa34d9a4af8a889f9c2728ac30472a59ae8493f20d7d77627b",
-  "notes": "Role-based akses APK, Weekly admin-only, SKU Settings untuk admin dan role Inventory, serta auto-updater GitHub.",
-  "publishedAt": "2026-12-20T13:53:30Z"
+  "versionCode": 6,
+  "versionName": "1.5.0",
+  "apkUrl": "https://github.com/pradana93/vt-inv-control-releases/releases/download/v1.5.0/DCVittoria-Inventory-1.5.0-release.apk",
+  "sha256": "6de82d2d379b20b0794698865fe3a3f969af1d957d8c89ecb4c2f945851cb401",
+  "notes": "Akses Warehouse untuk SPV dan admin: login area, input KPI harian, input massal, riwayat mingguan, dan pindah area di Akun.",
+  "publishedAt": "2026-12-20T14:45:43Z"
 }
