@@ -1,8 +1,8 @@
 {
-  "versionCode": 8,
-  "versionName": "1.5.2",
-  "apkUrl": "https://github.com/pradana93/vt-inv-control-releases/releases/download/v1.5.2/DCVittoria-Inventory-1.5.2-release.apk",
-  "sha256": "82fe434ff442d1407cfc30111ba8f472556f5939d0b864839558c9cd06dad7da",
-  "notes": "Detail DSI, perbandingan BBB/BBT, prioritas pesan, delta mingguan, progres input Warehouse, dan nama/UOM tampilan di APK.",
-  "publishedAt": "2026-12-20T16:02:14Z"
+  "versionCode": 9,
+  "versionName": "1.5.3",
+  "apkUrl": "https://github.com/pradana93/vt-inv-control-releases/releases/download/v1.5.3/DCVittoria-Inventory-1.5.3-release.apk",
+  "sha256": "b3bf13fe0ec5576c78b6ee56c5fac6522a9993d7f94026c9a72994657b345ce5",
+  "notes": "Perbaikan animasi perbandingan entitas BBB/BBT di Beranda: kartu tetap di tempat, konten di bawah fade dan geser vertikal halus.",
+  "publishedAt": "2026-12-20T23:15:40Z"
 }
