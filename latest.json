@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "versionName": "1.5.1",
-  "apkUrl": "https://github.com/pradana93/vt-inv-control-releases/releases/download/v1.5.1/DCVittoria-Inventory-1.5.1-release.apk",
-  "sha256": "92f6a3ddb215080d0de639b0d2eef7b343f4054e8b95ed800826b08fa6c30e2e",
-  "notes": "Semua input tanggal di APK kini memakai popup kalender: Weekly, Input KPI Harian, dan Input Massal.",
-  "publishedAt": "2026-12-20T15:28:45Z"
+  "versionCode": 8,
+  "versionName": "1.5.2",
+  "apkUrl": "https://github.com/pradana93/vt-inv-control-releases/releases/download/v1.5.2/DCVittoria-Inventory-1.5.2-release.apk",
+  "sha256": "82fe434ff442d1407cfc30111ba8f472556f5939d0b864839558c9cd06dad7da",
+  "notes": "Detail DSI, perbandingan BBB/BBT, prioritas pesan, delta mingguan, progres input Warehouse, dan nama/UOM tampilan di APK.",
+  "publishedAt": "2026-12-20T16:02:14Z"
 }
