@@ -1,8 +1,8 @@
 {
-  "versionCode": 9,
-  "versionName": "1.5.3",
-  "apkUrl": "https://github.com/pradana93/vt-inv-control-releases/releases/download/v1.5.3/DCVittoria-Inventory-1.5.3-release.apk",
-  "sha256": "b3bf13fe0ec5576c78b6ee56c5fac6522a9993d7f94026c9a72994657b345ce5",
-  "notes": "Perbaikan animasi perbandingan entitas BBB/BBT di Beranda: kartu tetap di tempat, konten di bawah fade dan geser vertikal halus.",
-  "publishedAt": "2026-12-20T23:15:40Z"
+  "versionCode": 10,
+  "versionName": "1.6.0",
+  "apkUrl": "https://github.com/pradana93/vt-inv-control-releases/releases/download/v1.6.0/DCVittoria-Inventory-1.6.0-release.apk",
+  "sha256": "51afed6961378f261fbcd387a441732902b5895e43bf4b2e1856626cc3a551e3",
+  "notes": "Pengaturan SKU: opsi satuan harga per Default UOM atau per UOM sumber (otomatis dikali faktor), plus perbaikan Bangor Chicken Wings ke Pack.",
+  "publishedAt": "2026-12-21T04:42:31Z"
 }
