@@ -1,8 +1,8 @@
 {
-  "versionCode": 16,
-  "versionName": "1.7.4",
-  "apkUrl": "https://github.com/pradana93/vt-inv-control-releases/releases/download/v1.7.4/DCVittoria-Inventory-1.7.4-release.apk",
-  "sha256": "d9ee8e749990c071ce8cbc29e3e739b52a4a9acd413327dd797ad9163846854d",
-  "notes": "Perbaikan konversi faktor pada Opname/SO/Cycle Count: snapshot acuan dibagi faktor sebelum dibandingkan dengan stok fisik; akurasi ikut benar.",
-  "publishedAt": "2026-12-22T04:45:48Z"
+  "versionCode": 17,
+  "versionName": "1.8.0",
+  "apkUrl": "https://github.com/pradana93/vt-inv-control-releases/releases/download/v1.8.0/DCVittoria-Inventory-1.8.0-release.apk",
+  "sha256": "c69d36f1493401c799e5597b438059179486222c0b2215eae98809759a0655ed",
+  "notes": "KPI Utama DC & GMP, input dan rekap produktivitas, histori Field KPI dengan reward.",
+  "publishedAt": "2026-12-22T06:31:07Z"
 }
