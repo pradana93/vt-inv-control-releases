@@ -1,8 +1,8 @@
 {
-  "versionCode": 18,
-  "versionName": "1.8.1",
-  "apkUrl": "https://github.com/pradana93/vt-inv-control-releases/releases/download/v1.8.1/DCVittoria-Inventory-1.8.1-release.apk",
-  "sha256": "33fc15f4081824e26eeb049580307ad0bce6fa752df1f59fc7b7787227990764",
-  "notes": "KPI lapangan 28 staff + 8 tim, kehadiran otomatis, batas terlambat 5 menit.",
-  "publishedAt": "2026-12-22T08:16:12Z"
+  "versionCode": 19,
+  "versionName": "1.9.0",
+  "apkUrl": "https://github.com/pradana93/vt-inv-control-releases/releases/download/v1.9.0/DCVittoria-Inventory-1.9.0-release.apk",
+  "sha256": "e71d5b0944320688b15853c67728c1711435fa0b67b44582516a87d5ba6a1933",
+  "notes": "Role Stock Keeper khusus SO Penuh dengan blind count, calculator lebih lengkap (1/x, kali implisit, smart equals).",
+  "publishedAt": "2026-12-22T09:00:13Z"
 }
