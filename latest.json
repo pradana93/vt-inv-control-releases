@@ -1,8 +1,8 @@
 {
-  "versionCode": 14,
-  "versionName": "1.7.2",
-  "apkUrl": "https://github.com/pradana93/vt-inv-control-releases/releases/download/v1.7.2/DCVittoria-Inventory-1.7.2-release.apk",
-  "sha256": "65306431f647c88ae4150b86195f284c429a72fcb76c76d0e388528b1677905e",
-  "notes": "Kalkulator stok fisik jadi scientific: trigonometri DEG, akar, pangkat, x2, persen, kurung, dan pi.",
-  "publishedAt": "2026-12-22T04:08:19Z"
+  "versionCode": 15,
+  "versionName": "1.7.3",
+  "apkUrl": "https://github.com/pradana93/vt-inv-control-releases/releases/download/v1.7.3/DCVittoria-Inventory-1.7.3-release.apk",
+  "sha256": "eacbea9db9ec336525ed2b216617d78b8cc0d0e84b36517be2f5bda0f10c5f5f",
+  "notes": "Variance live di Isi Opname: Fisik - Snapshot acuan, persen, warna hijau/merah, dan tampil di dialog kalkulator.",
+  "publishedAt": "2026-12-22T04:22:58Z"
 }
