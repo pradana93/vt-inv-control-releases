@@ -1,8 +1,8 @@
 {
-  "versionCode": 15,
-  "versionName": "1.7.3",
-  "apkUrl": "https://github.com/pradana93/vt-inv-control-releases/releases/download/v1.7.3/DCVittoria-Inventory-1.7.3-release.apk",
-  "sha256": "eacbea9db9ec336525ed2b216617d78b8cc0d0e84b36517be2f5bda0f10c5f5f",
-  "notes": "Variance live di Isi Opname: Fisik - Snapshot acuan, persen, warna hijau/merah, dan tampil di dialog kalkulator.",
-  "publishedAt": "2026-12-22T04:22:58Z"
+  "versionCode": 16,
+  "versionName": "1.7.4",
+  "apkUrl": "https://github.com/pradana93/vt-inv-control-releases/releases/download/v1.7.4/DCVittoria-Inventory-1.7.4-release.apk",
+  "sha256": "d9ee8e749990c071ce8cbc29e3e739b52a4a9acd413327dd797ad9163846854d",
+  "notes": "Perbaikan konversi faktor pada Opname/SO/Cycle Count: snapshot acuan dibagi faktor sebelum dibandingkan dengan stok fisik; akurasi ikut benar.",
+  "publishedAt": "2026-12-22T04:45:48Z"
 }
