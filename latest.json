@@ -1,8 +1,8 @@
 {
-  "versionCode": 17,
-  "versionName": "1.8.0",
-  "apkUrl": "https://github.com/pradana93/vt-inv-control-releases/releases/download/v1.8.0/DCVittoria-Inventory-1.8.0-release.apk",
-  "sha256": "c69d36f1493401c799e5597b438059179486222c0b2215eae98809759a0655ed",
-  "notes": "KPI Utama DC & GMP, input dan rekap produktivitas, histori Field KPI dengan reward.",
-  "publishedAt": "2026-12-22T06:31:07Z"
+  "versionCode": 18,
+  "versionName": "1.8.1",
+  "apkUrl": "https://github.com/pradana93/vt-inv-control-releases/releases/download/v1.8.1/DCVittoria-Inventory-1.8.1-release.apk",
+  "sha256": "33fc15f4081824e26eeb049580307ad0bce6fa752df1f59fc7b7787227990764",
+  "notes": "KPI lapangan 28 staff + 8 tim, kehadiran otomatis, batas terlambat 5 menit.",
+  "publishedAt": "2026-12-22T08:16:12Z"
 }
