@@ -1,8 +1,8 @@
 {
-  "versionCode": 10,
-  "versionName": "1.6.0",
-  "apkUrl": "https://github.com/pradana93/vt-inv-control-releases/releases/download/v1.6.0/DCVittoria-Inventory-1.6.0-release.apk",
-  "sha256": "51afed6961378f261fbcd387a441732902b5895e43bf4b2e1856626cc3a551e3",
-  "notes": "Pengaturan SKU: opsi satuan harga per Default UOM atau per UOM sumber (otomatis dikali faktor), plus perbaikan Bangor Chicken Wings ke Pack.",
-  "publishedAt": "2026-12-21T04:42:31Z"
+  "versionCode": 11,
+  "versionName": "1.6.1",
+  "apkUrl": "https://github.com/pradana93/vt-inv-control-releases/releases/download/v1.6.1/DCVittoria-Inventory-1.6.1-release.apk",
+  "sha256": "7f4985b8a1b39c3eedef967f1140bcadd17d15b50b725eb251f9c843a412fa3f",
+  "notes": "Baseline dinamis bulan sebelumnya: Desember 2026 dibanding November 2026, label pembanding tampil di hero dan footer APK.",
+  "publishedAt": "2026-12-22T01:53:26Z"
 }
