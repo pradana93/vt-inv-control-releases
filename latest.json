@@ -1,8 +1,8 @@
 {
-  "versionCode": 27,
-  "versionName": "2.5.0",
-  "apkUrl": "https://github.com/pradana93/vt-inv-control-releases/releases/download/v2.5.0/DCVittoria-Inventory-2.5.0-release.apk",
-  "sha256": "661d7913067bd26d403ddaf1f3b8a3d696ee7ed723563dc74183a10c66a05667",
-  "notes": "Tren: grafik nilai persediaan dan aktivitas DO gaya trading (Garis/Candle/Bar, crosshair, histogram perubahan/volume, garis nilai terakhir).",
-  "publishedAt": "2026-12-23T06:30:59Z"
+  "versionCode": 28,
+  "versionName": "2.6.0",
+  "apkUrl": "https://github.com/pradana93/vt-inv-control-releases/releases/download/v2.6.0/DCVittoria-Inventory-2.6.0-release.apk",
+  "sha256": "71cc4d151d5d4da154591c021f85818af227114a1fcec22513abf67aecd4d497",
+  "notes": "Tindak lanjut rekomendasi Cycle Count di APK, auto-sync offline saat internet kembali, dan perintah Jarvis /detail SKU.",
+  "publishedAt": "2026-12-23T09:18:10Z"
 }
