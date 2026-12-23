@@ -1,8 +1,8 @@
 {
-  "versionCode": 31,
-  "versionName": "2.8.1",
-  "apkUrl": "https://github.com/pradana93/vt-inv-control-releases/releases/download/v2.8.1/DCVittoria-Inventory-2.8.1-release.apk",
-  "sha256": "b65d43f445eceee365d932bfea82b271c7dfc4b220816c178a56a5718a0d2174",
-  "notes": "Perbaikan Bursa Vittoria: tab aktif tidak putih lagi di tema gelap; indeks IHSG Vittoria dihitung dari emiten valid value-weighted (tanpa distorsi qty negatif). Tetap simulasi paper trading.",
-  "publishedAt": "2026-12-23T18:40:21Z"
+  "versionCode": 32,
+  "versionName": "2.8.2",
+  "apkUrl": "https://github.com/pradana93/vt-inv-control-releases/releases/download/v2.8.2/DCVittoria-Inventory-2.8.2-release.apk",
+  "sha256": "9a490ecb11362eed7f78f78eae501f6d1a21b819ce57383aee64ba074501d87d",
+  "notes": "Bursa Vittoria pakai kerangka Market Cap: nilai persediaan SKU = market cap emiten, IHSG Vittoria = indeks market cap, universe indeks sama dengan daftar emiten aktif. Hero dan detail menampilkan Market cap Rp.",
+  "publishedAt": "2026-12-23T21:53:53Z"
 }
