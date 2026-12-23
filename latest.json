@@ -1,8 +1,8 @@
 {
-  "versionCode": 24,
-  "versionName": "2.2.0",
-  "apkUrl": "https://github.com/pradana93/vt-inv-control-releases/releases/download/v2.2.0/DCVittoria-Inventory-2.2.0-release.apk",
-  "sha256": "11989828d12d1f22ed0594e1c9e3f41bfcb5a21ee7767033643b0a398e0049ae",
-  "notes": "Edit Lead Time di Pengaturan SKU Web dan APK sebagai override, tersimpan di lapisan pengaturan tanpa menimpa workbook.",
-  "publishedAt": "2026-12-23T04:58:47Z"
+  "versionCode": 25,
+  "versionName": "2.3.0",
+  "apkUrl": "https://github.com/pradana93/vt-inv-control-releases/releases/download/v2.3.0/DCVittoria-Inventory-2.3.0-release.apk",
+  "sha256": "0d0649b389bf0ca6113492146349c24e07b647f33fd9b670a089ce80972be81e",
+  "notes": "Perbaikan pemakaian per hari, trend pergerakan stok per SKU, dan estimasi tanggal stok habis.",
+  "publishedAt": "2026-12-23T05:18:30Z"
 }
