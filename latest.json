@@ -1,8 +1,8 @@
 {
-  "versionCode": 28,
-  "versionName": "2.6.0",
-  "apkUrl": "https://github.com/pradana93/vt-inv-control-releases/releases/download/v2.6.0/DCVittoria-Inventory-2.6.0-release.apk",
-  "sha256": "71cc4d151d5d4da154591c021f85818af227114a1fcec22513abf67aecd4d497",
-  "notes": "Tindak lanjut rekomendasi Cycle Count di APK, auto-sync offline saat internet kembali, dan perintah Jarvis /detail SKU.",
-  "publishedAt": "2026-12-23T09:18:10Z"
+  "versionCode": 29,
+  "versionName": "2.7.0",
+  "apkUrl": "https://github.com/pradana93/vt-inv-control-releases/releases/download/v2.7.0/DCVittoria-Inventory-2.7.0-release.apk",
+  "sha256": "a787d2fd4fd244298225c9d4e4f168066c4f818f339491e277db0979ed8c07e8",
+  "notes": "Tren: arsip history harian, rentang 7H/30H/90H/Semua, MA3/7/20, event marker, HUD trading, banding BBB/BBT, insight otomatis, volume toggle, bagikan screenshot.",
+  "publishedAt": "2026-12-23T09:41:31Z"
 }
