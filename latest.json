@@ -1,8 +1,8 @@
 {
-  "versionCode": 22,
-  "versionName": "2.0.0",
-  "apkUrl": "https://github.com/pradana93/vt-inv-control-releases/releases/download/v2.0.0/DCVittoria-Inventory-2.0.0-release.apk",
-  "sha256": "3263d1125b511b93b0578e07245d1e4ecff9b346390ee255963fbcf3de9f6903",
-  "notes": "Mode offline SO Penuh Stock Keeper: cache sesi, simpan lokal, sinkronisasi otomatis/manual, blind count tetap aman.",
-  "publishedAt": "2026-12-22T13:55:31Z"
+  "versionCode": 23,
+  "versionName": "2.1.0",
+  "apkUrl": "https://github.com/pradana93/vt-inv-control-releases/releases/download/v2.1.0/DCVittoria-Inventory-2.1.0-release.apk",
+  "sha256": "4a657f8a434acf8390988a76a68ce0e3398a389b858a03e0de0dc879f45777e8",
+  "notes": "Timestamp simpan offline di notifikasi, alert anomali stok/harga, reliabilitas Jarvis, rekomendasi Cycle Count 60 hari.",
+  "publishedAt": "2026-12-23T03:29:02Z"
 }
