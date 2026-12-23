@@ -1,8 +1,8 @@
 {
-  "versionCode": 29,
-  "versionName": "2.7.0",
-  "apkUrl": "https://github.com/pradana93/vt-inv-control-releases/releases/download/v2.7.0/DCVittoria-Inventory-2.7.0-release.apk",
-  "sha256": "a787d2fd4fd244298225c9d4e4f168066c4f818f339491e277db0979ed8c07e8",
-  "notes": "Tren: arsip history harian, rentang 7H/30H/90H/Semua, MA3/7/20, event marker, HUD trading, banding BBB/BBT, insight otomatis, volume toggle, bagikan screenshot.",
-  "publishedAt": "2026-12-23T09:41:31Z"
+  "versionCode": 30,
+  "versionName": "2.8.0",
+  "apkUrl": "https://github.com/pradana93/vt-inv-control-releases/releases/download/v2.8.0/DCVittoria-Inventory-2.8.0-release.apk",
+  "sha256": "4d17cd9b4a09faf2acbaa0836015303fd5d668ef90054a38bdbddd30558a23d0",
+  "notes": "Bursa Vittoria: mini-game paper trading Long/Short virtual. Indeks persediaan BBB/BBT, emiten SKU, watchlist, portofolio, leaderboard, misi, badge, XP, dan Jarvis recap. Simulasi tanpa uang sungguhan. Stock Keeper diblokir dari Bursa.",
+  "publishedAt": "2026-12-23T16:40:53Z"
 }
