@@ -1,8 +1,8 @@
 {
-  "versionCode": 32,
-  "versionName": "2.8.2",
-  "apkUrl": "https://github.com/pradana93/vt-inv-control-releases/releases/download/v2.8.2/DCVittoria-Inventory-2.8.2-release.apk",
-  "sha256": "9a490ecb11362eed7f78f78eae501f6d1a21b819ce57383aee64ba074501d87d",
-  "notes": "Bursa Vittoria pakai kerangka Market Cap: nilai persediaan SKU = market cap emiten, IHSG Vittoria = indeks market cap, universe indeks sama dengan daftar emiten aktif. Hero dan detail menampilkan Market cap Rp.",
-  "publishedAt": "2026-12-23T21:53:53Z"
+  "versionCode": 33,
+  "versionName": "2.9.0",
+  "apkUrl": "https://github.com/pradana93/vt-inv-control-releases/releases/download/v2.9.0/DCVittoria-Inventory-2.9.0-release.apk",
+  "sha256": "bb8eab4e6ac03bf1c28f335a18355db01a44d8aca03b4989c22ea7d0b3ae70d9",
+  "notes": "Pengingat closing lokal di APK: notifikasi Senin-Sabtu pukul 14.00 dan 15.00 WIB untuk cek SO Penuh, Cycle Count, dan input harian. Switch on/off di Akun, izin notifikasi Android 13+, alarm dibatalkan saat logout dan dijadwalkan ulang setelah reboot/update.",
+  "publishedAt": "2026-12-23T23:23:14Z"
 }
