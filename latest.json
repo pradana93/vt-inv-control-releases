@@ -1,8 +1,8 @@
 {
-  "versionCode": 25,
-  "versionName": "2.3.0",
-  "apkUrl": "https://github.com/pradana93/vt-inv-control-releases/releases/download/v2.3.0/DCVittoria-Inventory-2.3.0-release.apk",
-  "sha256": "0d0649b389bf0ca6113492146349c24e07b647f33fd9b670a089ce80972be81e",
-  "notes": "Perbaikan pemakaian per hari, trend pergerakan stok per SKU, dan estimasi tanggal stok habis.",
-  "publishedAt": "2026-12-23T05:18:30Z"
+  "versionCode": 26,
+  "versionName": "2.4.0",
+  "apkUrl": "https://github.com/pradana93/vt-inv-control-releases/releases/download/v2.4.0/DCVittoria-Inventory-2.4.0-release.apk",
+  "sha256": "3eee4ed9063119d761499ba2dbfafb4006a5a2fa38c7042c81f1c7e8996d49a7",
+  "notes": "Trading-style stock trend chart: mode Garis/Candle, crosshair sentuh/geser, histogram perubahan stok, proyeksi estimasi habis.",
+  "publishedAt": "2026-12-23T05:49:10Z"
 }
